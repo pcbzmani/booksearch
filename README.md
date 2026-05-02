@@ -5,7 +5,7 @@ A minimal static starter web app for searching book names, showing related book 
 ## What works now
 
 - Searches related books through Open Library.
-- Looks for public sale prices from Google Books when available.
+- Looks for public sale prices from Google Books when available, including ISBN-level checks for each result.
 - Shows Amazon, AbeBooks, and Bookshop search links for live price checking.
 - Runs as a static site, so it can be hosted on GitHub Pages.
 

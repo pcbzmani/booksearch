@@ -193,11 +193,28 @@ button:hover {
 .price-row {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   gap: 12px;
   padding: 9px 10px;
   border-radius: 6px;
   background: #f3efe6;
   font-size: 0.9rem;
+}
+
+.price-row--available {
+  color: #0d3f3c;
+  background: #dff0e8;
+}
+
+.price-row span {
+  display: grid;
+  gap: 2px;
+}
+
+.price-row small {
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.2;
 }
 
 .price-row strong {
