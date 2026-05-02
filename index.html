@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Book Price Finder</title>
+    <link rel="preconnect" href="https://openlibrary.org">
+    <link rel="preconnect" href="https://www.googleapis.com">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="search-panel" aria-labelledby="app-title">
+        <div>
+          <p class="eyebrow">Starter sample</p>
+          <h1 id="app-title">Book Price Finder</h1>
+          <p class="intro">
+            Search a book title and compare related editions with live book data,
+            Google Books sale prices when available, and retailer price-check links.
+          </p>
+        </div>
+
+        <form id="search-form" class="search-form">
+          <label for="query">Book name</label>
+          <div class="search-row">
+            <input
+              id="query"
+              name="query"
+              type="search"
+              placeholder="Try Harry Potter"
+              autocomplete="off"
+              required
+            >
+            <button type="submit">Search</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="status-bar" aria-live="polite">
+        <div id="status">Enter a title to find related books.</div>
+        <button id="clear-button" type="button" hidden>Clear</button>
+      </section>
+
+      <section id="results" class="results" aria-label="Book search results"></section>
+    </main>
+
+    <template id="book-template">
+      <article class="book-card">
+        <div class="cover-wrap">
+          <img class="cover" alt="">
+        </div>
+        <div class="book-body">
+          <div>
+            <h2 class="book-title"></h2>
+            <p class="book-meta"></p>
+          </div>
+          <div class="price-list"></div>
+          <div class="links"></div>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
